@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|c:\\users\\vinhtranit\\desktop\\redrouter\\providers\\openaiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|solutionrelative:providers\\openaiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|c:\\users\\vinhtranit\\desktop\\redrouter\\providers\\geminiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|solutionrelative:providers\\geminiprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|c:\\users\\vinhtranit\\desktop\\redrouter\\providers\\claudeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB6C8E0-66FA-05C0-8CF3-EE598BA2F9B9}|RedRouter.csproj|solutionrelative:providers\\claudeprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{809f6ff3-8092-454a-8003-6d4091f9b5bb}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{80454082-9ab8-47d4-af23-82bf6739e2a9}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:25:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:26:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:27:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:28:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GeminiProvider.cs",
+              "DocumentMoniker": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\GeminiProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\GeminiProvider.cs",
+              "ToolTip": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\GeminiProvider.cs",
+              "RelativeToolTip": "Providers\\GeminiProvider.cs",
+              "ViewState": "AgIAAHwAAAAAAAAAAAASwIMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T15:37:44.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OpenAIProvider.cs",
+              "DocumentMoniker": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\OpenAIProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\OpenAIProvider.cs",
+              "ToolTip": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\OpenAIProvider.cs",
+              "RelativeToolTip": "Providers\\OpenAIProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T15:27:37.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaudeProvider.cs",
+              "DocumentMoniker": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\ClaudeProvider.cs",
+              "RelativeDocumentMoniker": "Providers\\ClaudeProvider.cs",
+              "ToolTip": "C:\\Users\\vinhtranit\\Desktop\\RedRouter\\Providers\\ClaudeProvider.cs",
+              "RelativeToolTip": "Providers\\ClaudeProvider.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAqwIIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-18T15:27:30.998Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1473,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1473,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
